@@ -1,0 +1,7 @@
+2026-03-11 18:38:09,836 [INFO] <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-03-11 18:38:11,834 [ERROR] Failed to initialise Kafka: NoBrokersAvailable
+2026-03-11 18:38:58,658 [INFO] <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-03-11 18:39:00,661 [ERROR] Failed to initialise Kafka: NoBrokersAvailable
+2026-03-11 18:46:19,239 [INFO] <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-03-11 18:46:21,235 [ERROR] Failed to initialise Kafka: NoBrokersAvailable
+2026-03-11 20:21:24,884 [ERROR] Redis connection failed
